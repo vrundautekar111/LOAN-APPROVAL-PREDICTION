@@ -13,7 +13,7 @@ After submitting the application, the system processes the information and provi
 Technologies Used
 Python
 Pandas
-NumPy
+NumPy 
 Scikit-learn
 Logistic Regression
 Flask 
